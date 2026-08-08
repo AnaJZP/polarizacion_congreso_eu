@@ -1,0 +1,27 @@
+# Dependencias del proyecto corpus_politico
+# Instala con: pip install -r requirements.txt
+
+# ── Núcleo (obligatorio) ──────────────────────────────────────────────────────
+requests>=2.28
+beautifulsoup4>=4.12
+lxml>=4.9          # parser HTML más robusto para BeautifulSoup
+pdfplumber>=0.9    # extracción de texto de PDFs
+pandas>=1.5
+tqdm>=4.64
+
+# ── NLP (muy recomendado) ─────────────────────────────────────────────────────
+spacy>=3.6
+# Modelo español: python -m spacy download es_core_news_lg
+
+# ── Topic modeling (uno de los dos) ──────────────────────────────────────────
+gensim>=4.3        # LDA con coherencia c_v (recomendado)
+# scikit-learn>=1.2  # alternativa si gensim da problemas
+
+# ── Visualización (para módulo 07) ───────────────────────────────────────────
+matplotlib>=3.6
+seaborn>=0.12
+
+# ── Análisis con transformers (opcional, requiere GPU o paciencia) ────────────
+# transformers>=4.30
+# torch>=2.0
+# datasets>=2.14

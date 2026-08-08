@@ -1,0 +1,4 @@
+pattern,type
+"\b(they|them|the other side|my colleagues on the other side|the opposition|the administration)\b",reference_to_other
+"\b(they claim|they say|they argue|they pretend|they want us to believe)\b",attribution
+"\b(instead of|rather than|contrary to|as opposed to|unlike)\b",contrast

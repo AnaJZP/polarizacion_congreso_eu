@@ -1,0 +1,47 @@
+# Data files (too large for GitHub)
+data/
+*.csv
+!outputs/**/*.csv
+!lexicons/**/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Word documents / paper generation
+*.docx
+*.pdf
+genera_word.py
+genera_word_completo.py
+articulo_contenido.py
+prompt_ejecucion.py
+viz_ideologico.py
+fix_acentos.py
+download_cronica_mx.py
+
+# Misc
+*.tar.gz
+*.zip
+.env
+*.log
